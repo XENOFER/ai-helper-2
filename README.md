@@ -4,17 +4,17 @@ Sends the HTTP requests you select in Burp to an AI and shows possible vulnerabi
 Works with Claude, OpenAI, OpenRouter, Amazon Bedrock, Azure OpenAI, Google Gemini, Mistral, xAI, Groq, DeepSeek,
 NVIDIA, Hugging Face, Together AI, Ollama, LM Studio and other compatible services.
 
-**Status:** version 1.4.0. An early version that has not been fully tested in Burp yet.
+**Status:** version 1.5.0. An early version that has not been fully tested in Burp yet.
 
 ## Install
 
 You need Burp Suite 2024.12 or newer, and an API key or a local AI server.
 
-1. Download [ai-helper-1.4.0.jar](ai-helper-1.4.0.jar).
+1. Download [ai-helper-1.5.0.jar](ai-helper-1.5.0.jar).
 2. In Burp, open **Extensions > Installed** and click **Add**.
 3. Set **Extension type** to **Java**, select the file and click **Next**.
 4. Open the new **AI Helper** tab, then **Settings**. Click **Add...**, choose your AI service, enter your key, and save.
-5. Under **Models**, click **Load models**, select a model and click **Use as main model** (or type its name).
+5. Under **Models**, click **Load models**, then double-click a model to use it as the main model (or type its name).
 6. Click **Test connection**.
 
 ## Use
@@ -27,7 +27,9 @@ On the **Results** tab, **Add to Burp issues...** adds the findings to Burp's is
 
 For Amazon Bedrock, change the region in the base URL. For Azure OpenAI, replace YOUR-RESOURCE with your resource name.
 
-The **Chat** tab lets you ask the AI anything with any provider you added. Chats are saved in the Burp project
+The **Chat** tab lets you ask the AI anything with any provider you added. Pick the provider and model beside
+**Ask**; the model list loads once per session. The preview can be turned off per project with
+"Don't ask again in this project". Chats are saved in the Burp project
 while saving is on, and you can delete them.
 
 ## Before you use it
