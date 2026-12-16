@@ -4,13 +4,13 @@ Sends the HTTP requests you select in Burp to an AI and shows possible vulnerabi
 Works with Claude, OpenAI, OpenRouter, Amazon Bedrock, Azure OpenAI, Google Gemini, Mistral, xAI, Groq, DeepSeek,
 NVIDIA, Hugging Face, Together AI, Ollama, LM Studio and other compatible services.
 
-**Status:** version 1.8.0. An early version that has not been fully tested in Burp yet.
+**Status:** version 1.9.0. An early version that has not been fully tested in Burp yet.
 
 ## Install
 
 You need Burp Suite 2024.12 or newer, and an API key or a local AI server.
 
-1. Download [ai-helper-1.8.0.jar](ai-helper-1.8.0.jar).
+1. Download [ai-helper-1.9.0.jar](ai-helper-1.9.0.jar).
 2. In Burp, open **Extensions > Installed** and click **Add**.
 3. Set **Extension type** to **Java**, select the file and click **Next**.
 4. Open the new **AI Helper** tab, then **Settings**. Click **Add...**, choose your AI service, enter your key, and save.
